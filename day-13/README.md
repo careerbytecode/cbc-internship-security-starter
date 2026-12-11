@@ -6,9 +6,9 @@ What it printed: ...
 
 What I learned: ...
 
-![output](output.png)
+![output](output_day13.png)
 
-> How: open Day 13 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above (keep the picture line).
+> How: open Day 13 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day13.png (that exact name) so the picture line shows it.
 
 ---
 <details><summary>Only if you use a laptop with Git (not needed in the browser)</summary>
@@ -24,10 +24,10 @@ What I learned: ...
 3. Make the file `practice-app-fixed/app.py`: in VS Code press File > New File, paste the whole Script above, press Ctrl + S (Mac: Cmd + S) and save it as `practice-app-fixed/app.py`. Colab: start a new cell with the line `%%writefile practice-app-fixed/app.py`, paste the script under it and run the cell.
 4. Copy practice-app/app.py to practice-app-fixed/app.py.
 5. Run it from the repo folder: `python day-12/find_issues.py practice-app-fixed`. Colab: `!python day-12/find_issues.py practice-app-fixed`.
-6. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4).
+6. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4) and save it as `output_day13.png`.
 7. Fix one weak spot at a time and commit each fix (for example: fix: parameterised login query).
 8. After each fix run: `python day-12/find_issues.py practice-app-fixed`
-9. Finish `practice-app-fixed/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output.png` and add the line `![output](output.png)`.
+9. Finish `practice-app-fixed/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day13.png` and add the line `![output](output_day13.png)`.
 10. Save it on GitHub: `git add .` then `git commit -m "Day 13: Fix them"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
 11. Open https://github.com/<your-username>/cbc-internship-security/tree/main/practice-app-fixed and check your files are there. Copy that address, paste it in the Day 13 box below and press Send. Day 14 opens at once.
 12. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-security` first. Still stuck: ask in the class Q&A with a screenshot.
