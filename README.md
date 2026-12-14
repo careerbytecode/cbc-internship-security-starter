@@ -15,5 +15,6 @@ Run every script from this folder, for example `python day-01/...`.
 - `data/auth.log`
 - `practice-app/app.py`
 - `practice-app/README.md`
+- `make_my_data.py`
 
 CareerByteCode Team
